@@ -1,9 +1,9 @@
 #ifndef DISTRHO_PLUGIN_INFO_H_INCLUDED
 #define DISTRHO_PLUGIN_INFO_H_INCLUDED
 
-#define DISTRHO_PLUGIN_BRAND "YourBrand"
+#define DISTRHO_PLUGIN_BRAND "Inqb8tr-jp"
 #define DISTRHO_PLUGIN_NAME  "SimpleGain"
-#define DISTRHO_PLUGIN_URI   "http://yourdomain.com/plugins/simplegain"
+#define DISTRHO_PLUGIN_URI   "https://github.com/Inqb8tr-jp/SimpleGain"
 
 #define DISTRHO_PLUGIN_HAS_UI        1
 #define DISTRHO_PLUGIN_IS_RT_SAFE    1

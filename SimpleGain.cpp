@@ -29,12 +29,12 @@ protected:
 
     const char* getMaker() const override
     {
-        return "Your Name";
+        return "Inqb8tr-jp";
     }
 
     const char* getHomePage() const override
     {
-        return "https://github.com/yourusername/simplegain";
+        return "https://github.com/Inqb8tr-jp/SimpleGain";
     }
 
     const char* getLicense() const override

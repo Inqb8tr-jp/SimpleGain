@@ -1,4 +1,3 @@
-BUILD_DIR = ./build
 #!/usr/bin/make -f
 # Makefile for SimpleGain plugin
 
@@ -16,6 +15,16 @@ FILES_DSP = \
 # ------------------------------------------------------------------------------
 # Do some magic
 
-include $(DPF_PATH)/Makefile.plugins.mk
+include ../../Makefile.plugins.mk
 
 # ------------------------------------------------------------------------------
+# --------------------------------------------------------------
+# Enable all possible plugin types
+
+TARGETS += jack
+TARGETS += lv2_dsp
+TARGETS += vst2
+TARGETS += vst3
+
+all: $(TARGETS)
+
